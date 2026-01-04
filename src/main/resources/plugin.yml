@@ -1,0 +1,15 @@
+name: knockout
+version: '1.0-SNAPSHOT'
+main: my.antekes1.schowek.knockout.Knockout
+api-version: '1.18'
+authors: [ antekes1 ]
+softdepend:
+  - ProtocolLib
+depend: [GSit]
+
+commands:
+  testcommand:
+    description: A test command to test plugin
+    usage: /test
+    aliases:
+      - test

@@ -1,0 +1,18 @@
+messages:
+  test_command_text: "This is the test command"
+  knocked_text: "POWALONY"
+  wait_for_help: "Czekaj na pomoc!"
+  killed_by: "Zostałeś zabity przez"
+  killed: "Zabiłeś"
+  dead: "Zginąłeś!"
+  reviving: "Podnosisz"
+  reviving_by: "Jesteś podnoszony przez"
+  reviving_canceled: "§cPrzerwano podnoszenie!"
+  revived_by: "§aZostałeś podniesiony przez"
+  revived: "§aPodniosłeś gracza"
+  dead_3d: "zginął"
+  dead_by_quit: "wyszedł podczas powalenia i zginął!"
+settings:
+  enabled: true
+  revive_time: 5
+  knocked_time: 30
